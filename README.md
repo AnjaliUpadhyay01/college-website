@@ -2,7 +2,7 @@
 
 A modern, fully responsive recreation of the **Ajay Kumar Garg Engineering College (AKGEC)** website — built with pure HTML5, CSS3, and Vanilla JavaScript. No frameworks. No dependencies.
 
-🌐 **Live Demo:** [your-username.github.io/akgec-website](https://your-username.github.io/akgec-website)
+🌐 **Live Demo:** [https://github.com/AnjaliUpadhyay01/college-website](https://github.com/AnjaliUpadhyay01/college-website)
 
 ---
 
